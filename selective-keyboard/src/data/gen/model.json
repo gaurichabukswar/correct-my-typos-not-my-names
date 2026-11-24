@@ -1,0 +1,47 @@
+{
+  "version": "lr-2026-11-24",
+  "note": "Logistic regression trained by scripts/train-model.mjs on tests/benchmark/train.jsonl; thresholds tuned on dev.",
+  "bias": -2.6017,
+  "weights": {
+    "edit_close": 1.2208,
+    "no_candidate": -0.2913,
+    "typo_pattern": 1.9356,
+    "cand_freq": 0.7268,
+    "ambiguous": -0.6544,
+    "strong_fix": 1.2988,
+    "known_misspelling": 0.6692,
+    "ctx_fit": 1.0151,
+    "short_word": -0.1743,
+    "cap_mid": -0.2994,
+    "cap_start": -0.1866,
+    "possessive": 0,
+    "slang": -0.0273,
+    "name_gaz": -0.6737,
+    "lex_hi": -4.1615,
+    "lex_es": -0.8798,
+    "lm_foreign": -1.1646,
+    "lm_english": 0.7016,
+    "ctx_left": 0.0999,
+    "ctx_right": 0.1654,
+    "ctx_x_foreign": -3.0051,
+    "ctx_english": -0.009,
+    "name_cue": -0.1244
+  },
+  "thresholds": {
+    "auto": 0.7,
+    "suggest": 0.4
+  },
+  "metrics": {
+    "trainAUC": 0.9965,
+    "devAUC": 0.9947,
+    "devECE": 0.0393,
+    "devAtThreshold": {
+      "tau": 0.7000000000000004,
+      "fixed": 360,
+      "wrongFix": 17,
+      "wrongChange": 17,
+      "missed": 53,
+      "utility": 309
+    }
+  }
+}

@@ -1,0 +1,632 @@
+[
+ {
+  "name": "Off",
+  "mode": "off",
+  "all": {
+   "sentences": 380,
+   "exact": 14.210526315789474,
+   "typos": 430,
+   "typoFixed": 0,
+   "typoWrongFix": 0,
+   "intentional": 2864,
+   "intentionalKept": 100,
+   "wronglyChanged": 0,
+   "precision": null,
+   "f1": 0,
+   "byKind": {
+    "name": {
+     "n": 40,
+     "kept": 100
+    },
+    "hinglish": {
+     "n": 2683,
+     "kept": 100
+    },
+    "spanish": {
+     "n": 131,
+     "kept": 100
+    },
+    "other": {
+     "n": 10,
+     "kept": 100
+    }
+   }
+  },
+  "byLang": {
+   "hinglish": {
+    "sentences": 300,
+    "exact": 13,
+    "typos": 349,
+    "typoFixed": 0,
+    "typoWrongFix": 0,
+    "intentional": 2683,
+    "intentionalKept": 100,
+    "wronglyChanged": 0,
+    "precision": null,
+    "f1": 0,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 2683,
+      "kept": 100
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 0,
+      "kept": null
+     }
+    }
+   },
+   "english": {
+    "sentences": 40,
+    "exact": 17.5,
+    "typos": 41,
+    "typoFixed": 0,
+    "typoWrongFix": 0,
+    "intentional": 45,
+    "intentionalKept": 100,
+    "wronglyChanged": 0,
+    "precision": null,
+    "f1": 0,
+    "byKind": {
+     "name": {
+      "n": 40,
+      "kept": 100
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   },
+   "spanglish": {
+    "sentences": 40,
+    "exact": 20,
+    "typos": 40,
+    "typoFixed": 0,
+    "typoWrongFix": 0,
+    "intentional": 136,
+    "intentionalKept": 100,
+    "wronglyChanged": 0,
+    "precision": null,
+    "f1": 0,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 131,
+      "kept": 100
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "Standard",
+  "mode": "standard",
+  "all": {
+   "sentences": 380,
+   "exact": 1.0526315789473684,
+   "typos": 430,
+   "typoFixed": 92.79069767441861,
+   "typoWrongFix": 31,
+   "intentional": 2864,
+   "intentionalKept": 15.677374301675977,
+   "wronglyChanged": 2415,
+   "precision": 14.024604569420035,
+   "f1": 24.366412213740457,
+   "byKind": {
+    "name": {
+     "n": 40,
+     "kept": 12.5
+    },
+    "hinglish": {
+     "n": 2683,
+     "kept": 15.989563920983974
+    },
+    "spanish": {
+     "n": 131,
+     "kept": 11.450381679389313
+    },
+    "other": {
+     "n": 10,
+     "kept": 0
+    }
+   }
+  },
+  "byLang": {
+   "hinglish": {
+    "sentences": 300,
+    "exact": 0,
+    "typos": 349,
+    "typoFixed": 91.69054441260745,
+    "typoWrongFix": 29,
+    "intentional": 2683,
+    "intentionalKept": 15.989563920983974,
+    "wronglyChanged": 2254,
+    "precision": 12.293507491356127,
+    "f1": 21.680216802168022,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 2683,
+      "kept": 15.989563920983974
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 0,
+      "kept": null
+     }
+    }
+   },
+   "english": {
+    "sentences": 40,
+    "exact": 10,
+    "typos": 41,
+    "typoFixed": 97.5609756097561,
+    "typoWrongFix": 1,
+    "intentional": 45,
+    "intentionalKept": 11.11111111111111,
+    "wronglyChanged": 40,
+    "precision": 49.382716049382715,
+    "f1": 65.57377049180329,
+    "byKind": {
+     "name": {
+      "n": 40,
+      "kept": 12.5
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 5,
+      "kept": 0
+     }
+    }
+   },
+   "spanglish": {
+    "sentences": 40,
+    "exact": 0,
+    "typos": 40,
+    "typoFixed": 97.5,
+    "typoWrongFix": 1,
+    "intentional": 136,
+    "intentionalKept": 11.029411764705882,
+    "wronglyChanged": 121,
+    "precision": 24.22360248447205,
+    "f1": 38.80597014925373,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 131,
+      "kept": 11.450381679389313
+     },
+     "other": {
+      "n": 5,
+      "kept": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "Selective v1 (Phase 1 rules)",
+  "mode": "selective-v1",
+  "all": {
+   "sentences": 380,
+   "exact": 71.05263157894737,
+   "typos": 430,
+   "typoFixed": 84.4186046511628,
+   "typoWrongFix": 22,
+   "intentional": 2864,
+   "intentionalKept": 97.93994413407822,
+   "wronglyChanged": 59,
+   "precision": 81.75675675675676,
+   "f1": 83.06636155606407,
+   "byKind": {
+    "name": {
+     "n": 40,
+     "kept": 80
+    },
+    "hinglish": {
+     "n": 2683,
+     "kept": 98.65821841222512
+    },
+    "spanish": {
+     "n": 131,
+     "kept": 88.54961832061069
+    },
+    "other": {
+     "n": 10,
+     "kept": 100
+    }
+   }
+  },
+  "byLang": {
+   "hinglish": {
+    "sentences": 300,
+    "exact": 72.33333333333333,
+    "typos": 349,
+    "typoFixed": 82.8080229226361,
+    "typoWrongFix": 21,
+    "intentional": 2683,
+    "intentionalKept": 98.65821841222512,
+    "wronglyChanged": 36,
+    "precision": 83.52601156069365,
+    "f1": 83.16546762589928,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 2683,
+      "kept": 98.65821841222512
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 0,
+      "kept": null
+     }
+    }
+   },
+   "english": {
+    "sentences": 40,
+    "exact": 72.5,
+    "typos": 41,
+    "typoFixed": 92.6829268292683,
+    "typoWrongFix": 1,
+    "intentional": 45,
+    "intentionalKept": 82.22222222222223,
+    "wronglyChanged": 8,
+    "precision": 80.85106382978724,
+    "f1": 86.36363636363637,
+    "byKind": {
+     "name": {
+      "n": 40,
+      "kept": 80
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   },
+   "spanglish": {
+    "sentences": 40,
+    "exact": 60,
+    "typos": 40,
+    "typoFixed": 90,
+    "typoWrongFix": 0,
+    "intentional": 136,
+    "intentionalKept": 88.97058823529412,
+    "wronglyChanged": 15,
+    "precision": 70.58823529411765,
+    "f1": 79.12087912087912,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 131,
+      "kept": 88.54961832061069
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "Selective v2 (left context only)",
+  "mode": "selective",
+  "all": {
+   "sentences": 380,
+   "exact": 78.15789473684211,
+   "typos": 430,
+   "typoFixed": 82.32558139534883,
+   "typoWrongFix": 16,
+   "intentional": 2864,
+   "intentionalKept": 99.51117318435755,
+   "wronglyChanged": 14,
+   "precision": 92.1875,
+   "f1": 86.97788697788698,
+   "byKind": {
+    "name": {
+     "n": 40,
+     "kept": 100
+    },
+    "hinglish": {
+     "n": 2683,
+     "kept": 99.51546775997018
+    },
+    "spanish": {
+     "n": 131,
+     "kept": 99.23664122137404
+    },
+    "other": {
+     "n": 10,
+     "kept": 100
+    }
+   }
+  },
+  "byLang": {
+   "hinglish": {
+    "sentences": 300,
+    "exact": 74.66666666666667,
+    "typos": 349,
+    "typoFixed": 79.94269340974212,
+    "typoWrongFix": 15,
+    "intentional": 2683,
+    "intentionalKept": 99.51546775997018,
+    "wronglyChanged": 13,
+    "precision": 90.87947882736157,
+    "f1": 85.0609756097561,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 2683,
+      "kept": 99.51546775997018
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 0,
+      "kept": null
+     }
+    }
+   },
+   "english": {
+    "sentences": 40,
+    "exact": 97.5,
+    "typos": 41,
+    "typoFixed": 97.5609756097561,
+    "typoWrongFix": 1,
+    "intentional": 45,
+    "intentionalKept": 100,
+    "wronglyChanged": 0,
+    "precision": 97.5609756097561,
+    "f1": 97.5609756097561,
+    "byKind": {
+     "name": {
+      "n": 40,
+      "kept": 100
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   },
+   "spanglish": {
+    "sentences": 40,
+    "exact": 85,
+    "typos": 40,
+    "typoFixed": 87.5,
+    "typoWrongFix": 0,
+    "intentional": 136,
+    "intentionalKept": 99.26470588235294,
+    "wronglyChanged": 1,
+    "precision": 97.22222222222223,
+    "f1": 92.10526315789474,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 131,
+      "kept": 99.23664122137404
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   }
+  }
+ },
+ {
+  "name": "Selective v2 (bidirectional)",
+  "mode": "selective",
+  "all": {
+   "sentences": 380,
+   "exact": 78.6842105263158,
+   "typos": 430,
+   "typoFixed": 83.72093023255815,
+   "typoWrongFix": 17,
+   "intentional": 2864,
+   "intentionalKept": 99.40642458100558,
+   "wronglyChanged": 17,
+   "precision": 91.37055837563452,
+   "f1": 87.37864077669903,
+   "byKind": {
+    "name": {
+     "n": 40,
+     "kept": 100
+    },
+    "hinglish": {
+     "n": 2683,
+     "kept": 99.44092433842714
+    },
+    "spanish": {
+     "n": 131,
+     "kept": 98.47328244274809
+    },
+    "other": {
+     "n": 10,
+     "kept": 100
+    }
+   }
+  },
+  "byLang": {
+   "hinglish": {
+    "sentences": 300,
+    "exact": 75,
+    "typos": 349,
+    "typoFixed": 81.08882521489971,
+    "typoWrongFix": 16,
+    "intentional": 2683,
+    "intentionalKept": 99.44092433842714,
+    "wronglyChanged": 15,
+    "precision": 90.12738853503184,
+    "f1": 85.36953242835595,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 2683,
+      "kept": 99.44092433842714
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 0,
+      "kept": null
+     }
+    }
+   },
+   "english": {
+    "sentences": 40,
+    "exact": 97.5,
+    "typos": 41,
+    "typoFixed": 97.5609756097561,
+    "typoWrongFix": 1,
+    "intentional": 45,
+    "intentionalKept": 100,
+    "wronglyChanged": 0,
+    "precision": 97.5609756097561,
+    "f1": 97.5609756097561,
+    "byKind": {
+     "name": {
+      "n": 40,
+      "kept": 100
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 0,
+      "kept": null
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   },
+   "spanglish": {
+    "sentences": 40,
+    "exact": 87.5,
+    "typos": 40,
+    "typoFixed": 92.5,
+    "typoWrongFix": 0,
+    "intentional": 136,
+    "intentionalKept": 98.52941176470588,
+    "wronglyChanged": 2,
+    "precision": 94.87179487179488,
+    "f1": 93.67088607594937,
+    "byKind": {
+     "name": {
+      "n": 0,
+      "kept": null
+     },
+     "hinglish": {
+      "n": 0,
+      "kept": null
+     },
+     "spanish": {
+      "n": 131,
+      "kept": 98.47328244274809
+     },
+     "other": {
+      "n": 5,
+      "kept": 100
+     }
+    }
+   }
+  }
+ }
+]

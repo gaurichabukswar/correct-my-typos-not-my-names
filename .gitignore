@@ -1,0 +1,17 @@
+# dependencies & builds
+node_modules/
+dist/
+dist-ssr/
+
+# secrets / local config (never commit keys)
+.env
+.env.*
+!.env.example
+*.local
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.log

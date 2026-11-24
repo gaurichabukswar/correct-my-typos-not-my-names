@@ -1,0 +1,38 @@
+{
+  "name": "selective-keyboard",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "eval": "node scripts/offline-eval.mjs",
+    "build-dict": "node scripts/build-dict.cjs",
+    "e2e": "node scripts/e2e.mjs",
+    "bench": "node scripts/benchmark.mjs",
+    "train": "node scripts/train-model.mjs",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.13.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.13.0",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "eslint": "^9.13.0",
+    "eslint-plugin-react": "^7.37.2",
+    "eslint-plugin-react-hooks": "^5.0.0",
+    "eslint-plugin-react-refresh": "^0.4.14",
+    "globals": "^15.11.0",
+    "puppeteer-core": "^23.11.1",
+    "vite": "^5.4.10",
+    "vitest": "^2.1.8",
+    "wordlist-english": "^1.2.1"
+  }
+}
