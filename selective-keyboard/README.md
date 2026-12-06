@@ -38,7 +38,7 @@ npm run dev            # serves on your network too
 
 | Command | What it checks | Time |
 |---|---|---|
-| `npm test` | 14 unit tests (dictionary, features, decisions, pipeline, scoring) | ~3 s |
+| `npm test` | 15 unit tests (dictionary, features, decisions, pipeline, scoring) | ~3 s |
 | `npm run e2e` | Types the 160 sentences in `tests/e2e/sentences.txt` into the **real app** (headless Chrome) in all three modes, scores every word, and clicks through every tab | ~4 min |
 | `npm run e2e -- --file=sentences-holdout.txt` | Same, on 100 sentences never used for tuning | ~3 min |
 | `npm run e2e -- --headed` | Watch it type | — |
