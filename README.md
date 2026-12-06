@@ -12,8 +12,9 @@ Phone autocorrect is a single global switch: when it's on, it rewrites names and
 | [`selective-keyboard/`](selective-keyboard/) | The prototype (React + Vite): keyboard, decision engine, study mode, evaluation suite. See its [README](selective-keyboard/README.md). |
 | [`selective-keyboard/docs/PHASE2_RESULTS.md`](selective-keyboard/docs/PHASE2_RESULTS.md) | Evaluation results (benchmark, ablation, end-to-end tests) |
 | [`selective-keyboard/docs/ARCHITECTURE.md`](selective-keyboard/docs/ARCHITECTURE.md) | System design |
+| [`selective-keyboard/docs/HOW_IT_WORKS.md`](selective-keyboard/docs/HOW_IT_WORKS.md) | Step-by-step walkthrough of one sentence through the engine |
 | [`PHASE2_RESEARCH.md`](PHASE2_RESEARCH.md) | Literature review and Phase 2 plan |
-| [`presentation/`](presentation/) | Slides material, speaker script and walkthrough video |
+| [`screenshots/`](screenshots/) | Screenshots of the app |
 
 ## Key results (held-out test, 787 real sentences)
 
