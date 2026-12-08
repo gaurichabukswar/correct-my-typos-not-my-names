@@ -13,6 +13,45 @@ Selective: hey Rohan kal ka plan kya hai yaar, I am so tired       ← 0 wrong c
 
 ---
 
+## See it in action
+
+The same Hinglish sentence is typed twice: first with **Standard** autocorrect, which turns `Rohan → Roman`, `hai → hair` and `yaar → year`, then with **Selective** autocorrect, which keeps the name and the Hindi words and still fixes `tierd → tired`. The *Decision log* on the right explains every decision.
+
+<p align="center">
+  <img src="screenshots/demo.gif" alt="Demo: the same sentence typed with Standard and Selective autocorrect" width="900">
+</p>
+<p align="center"><sub>15-second demo · <a href="screenshots/demo.mp4">full-resolution MP4</a></sub></p>
+
+### Off vs. Standard vs. Selective
+
+The phone after typing `hey Rohan kal ka plan kya hai yaar, I am so tierd` in each mode:
+
+| Autocorrect Off | Standard autocorrect | Selective (this project) |
+|:---:|:---:|:---:|
+| <img src="screenshots/phone-off.png" width="240" alt="Off mode"> | <img src="screenshots/phone-standard.png" width="240" alt="Standard mode"> | <img src="screenshots/phone-selective.png" width="240" alt="Selective mode"> |
+| typo `tierd` is left in | 5 intentional words wrongly changed | names and Hinglish kept, typo fixed |
+
+### Keyboard with the per-word decision log
+
+Each unknown word gets a probability of being a typo, P(typo), from a learned model. The panel shows which features pushed the decision each way. Here, `prowd` is close enough to a typo that the keyboard *suggests* `proud` but does not force the change.
+
+<p align="center"><img src="screenshots/keyboard-decision-log.png" alt="Keyboard tab with decision log" width="900"></p>
+
+### Compare tab and the learned model
+
+<table>
+<tr>
+<td width="62%"><img src="screenshots/compare.png" alt="Side-by-side comparison of the three modes"></td>
+<td width="38%"><img src="screenshots/model-weights.png" alt="Learned logistic-regression feature weights"></td>
+</tr>
+<tr>
+<td align="center"><sub>Any sentence, scored in all three modes</sub></td>
+<td align="center"><sub>Learned feature weights (blue → typo, green → keep)</sub></td>
+</tr>
+</table>
+
+---
+
 ## Contents
 
 1. [Quick start](#1-quick-start)
@@ -77,7 +116,7 @@ The full tables, the ablation study and the KLM time analysis are in [`selective
 ├── README.md                     ← this file
 ├── PHASE2_RESEARCH.md            literature review and Phase 2 plan
 ├── *.pdf                         project title and abstract
-├── screenshots/                  screenshots of the app
+├── screenshots/                  app screenshots + demo.gif / demo.mp4 used in this README
 └── selective-keyboard/           the prototype (React + Vite)
     ├── index.html                page shell
     ├── vite.config.js            dev server config (+ optional LLM endpoint)
@@ -145,6 +184,7 @@ The full tables, the ablation study and the KLM time analysis are in [`selective
     │   ├── klm.mjs               Keystroke-Level Model time analysis
     │   ├── lib/score.mjs         shared word-level scoring
     │   ├── explain.mjs           explain one sentence word by word
+    │   ├── record-demo.mjs       records the README demo video (puppeteer + Chrome)
     │   └── why-word.mjs, test-engine.mjs, margins.mjs, analyze-typos.mjs, offline-eval.mjs   small diagnostics
     │
     ├── data/
